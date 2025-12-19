@@ -1,0 +1,33 @@
+* {
+  text-align: center;
+  text-decoration: underline;
+  background-color:#0b1d2d;
+  color:aquamarine;
+
+}
+
+.container {
+  padding: 20px;
+  font-family: Arial;
+}
+
+.card { 
+  letter-spacing:2.7px;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+
+.warning {
+  color: red;
+  font-weight: bold;
+}
+
+.Congratulations {
+  color: green;
+  font-weight: bold;
+} 
+
+h1{
+  text-transform: uppercase;
+} 
